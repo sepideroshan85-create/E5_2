@@ -1,0 +1,30 @@
+import java.util.Scanner;
+
+public class NumberCheck {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("یک عدد اعشاری وارد کنید: ");
+        float number = scanner.nextFloat();
+
+        if (number == 0) {
+            System.out.println("صفر");
+        } else {
+            if (number > 0) {
+                System.out.println("مثبت");
+            } else {
+                System.out.println("منفی");
+            }
+
+            float absNumber = Math.abs(number);
+
+            if (absNumber < 1) {
+                System.out.println("small");
+            } else if (absNumber > 100000) {
+                System.out.println("large");
+            }
+        }
+
+        scanner.close();
+    }
+}
