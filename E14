@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class VowelPositions {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a string: ");
+        String inputString = scanner.nextLine();  // دریافت رشته ورودی از کاربر
+        String vowels = "aeiouAEIOU";  // مجموعه حروف صدادار (حروف کوچک و بزرگ)
+
+        System.out.print("Positions of vowels: ");  // نمایش متن قبل از چاپ موقعیت‌ها
+        for (int i = 0; i < inputString.length(); i++) {  // حلقه برای پیمایش تمام حروف رشته
+            // بررسی اینکه آیا حرف فعلی یک حرف صدادار است یا خیر
+            if (vowels.indexOf(inputString.charAt(i)) != -1) {
+                // اگر حرف صدادار بود، موقعیت آن را چاپ می‌کنیم
+                System.out.print(i + " ");
+            }
+        }
+    }
+}

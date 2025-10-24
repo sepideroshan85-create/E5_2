@@ -1,0 +1,9 @@
+Write a program that reads an integer and displays, using asterisks, a filled and hol
+low square, placed next to each other. For example, if the side length is 5, the pro
+gram should display
+ ***** *****
+ ***** *   *
+ ***** *   *
+ ***** *   *
+ ***** *****
+بعدا

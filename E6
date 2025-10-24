@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class AdjacentDuplicates {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int prev = -1, current;
+        boolean duplicatePrinted = false;
+
+        System.out.println("اعداد را وارد کنید (برای توقف صفر یا عدد منفی وارد کنید):");
+
+        while ((current = input.nextInt()) > 0) {
+            if (current == prev && !duplicatePrinted) {
+                System.out.print(current + " ");
+                duplicatePrinted = true;
+            } else if (current != prev) {
+                duplicatePrinted = false;
+            }
+            prev = current;
+        }
+    }
+}

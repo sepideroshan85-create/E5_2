@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+public class PrintCharacters {
+    public static void main(String[] args) {
+        // گرفتن ورودی از کاربر
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a word: ");
+        String word = scanner.nextLine(); // خواندن کلمه از کاربر
+
+        // چاپ هر کاراکتر در یک خط جداگانه
+        for (int i = 0; i < word.length(); i++) {
+            System.out.println(word.charAt(i)); // چاپ هر کاراکتر
+        }
+    }
+}

@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+public class CumulativeSum {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int sum = 0, number;
+
+        System.out.println("اعداد را وارد کنید (برای توقف صفر یا عدد منفی وارد کنید):");
+
+        while ((number = input.nextInt()) > 0) {
+            sum += number;
+            System.out.print(sum + " ");
+        }
+    }
+}

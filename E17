@@ -1,0 +1,13 @@
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        // چاپ جدول ضرب 1 تا 10
+        for (int i = 1; i <= 10; i++) {  // حلقه برای ردیف‌ها
+            for (int j = 1; j <= 10; j++) {  // حلقه برای ستون‌ها
+                // ضرب i و j و چاپ آن با فاصله
+                System.out.print(i * j + "\t");
+            }
+            // پس از چاپ هر ردیف، به خط بعدی می‌رویم
+            System.out.println();
+        }
+    }
+}

@@ -1,0 +1,35 @@
+import java.util.Scanner;
+
+public class FilledAndHollowSquare {
+    public static void main(String[] args) {
+        // گرفتن طول ضلع از کاربر
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter the side length of the square: ");
+        int sideLength = scanner.nextInt();
+
+        // حلقه برای ردیف‌ها
+        for (int i = 1; i <= sideLength; i++) {
+            // چاپ مربع پر
+            for (int j = 1; j <= sideLength; j++) {
+                System.out.print("*");
+            }
+
+            // فاصله بین دو مربع
+            System.out.print(" "); // یک فضای خالی بین دو مربع
+
+            // چاپ مربع توخالی
+            for (int j = 1; j <= sideLength; j++) {
+                // بررسی اینکه آیا در مرز هستیم یا نه
+                if (i == 1  i == sideLength  j == 1 || j == sideLength) {
+                    System.out.print("*");
+                } else {
+                    System.out.print(" ");
+                }
+            }
+
+            // چاپ خط جدید بعد از هر ردیف
+            System.out.println();
+        }
+    }
+}
+بعدا

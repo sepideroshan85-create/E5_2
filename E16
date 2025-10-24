@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class BinaryDigits {
+    public static void main(String[] args) {
+        // گرفتن ورودی از کاربر
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int number = scanner.nextInt(); // خواندن عدد از کاربر
+
+        // چاپ ارقام باینری
+        while (number > 0) {
+            System.out.println(number % 2); // چاپ باقی‌مانده (باینری دیجیت)
+            number = number / 2; // تقسیم عدد بر 2 برای مرحله بعد
+        }
+    }
+}
